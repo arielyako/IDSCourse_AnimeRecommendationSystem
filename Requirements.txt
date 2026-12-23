@@ -1,0 +1,6 @@
+pandas
+scikit-learn
+fastfm
+numpy
+scipy
+matplotlib
